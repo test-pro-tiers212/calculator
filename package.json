@@ -6,9 +6,13 @@
   "main": "calculator.js",
   "scripts": {
     "start": "node calculator.js",
-    "test": "node --test"
+    "test": "node --test",
+    "shop": "node shop/server.js"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "stripe": "^23.4.0"
   }
 }

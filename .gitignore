@@ -1,0 +1,5 @@
+shop/*.sqlite
+shop/*.sqlite-shm
+shop/*.sqlite-wal
+
+node_modules/
